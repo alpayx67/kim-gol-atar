@@ -6,7 +6,7 @@ Canlı futbol maçlarını izleyen, gol ihtimali yükselince haber veren ücrets
 
 1. [Kurulum dosyasını indir](https://github.com/alpayx67/kim-gol-atar/raw/main/Kim%20gol%20atar%20Kurulum.exe) ve aç.
 2. Windows "bilgisayarınızı korudu" derse **Ek bilgi**, sonra **Yine de çalıştır**. Dosya imzalı olmadığı için bu uyarı çıkabilir.
-3. İlk açılışta geçmiş maçlar iner. Bir kez yapılır, yaklaşık 15 dakika sürer.
+3. İlk açılışta geçmiş maçlar iner. Bir kez yapılır, yaklaşık 5 dakika sürer.
 
 Yeni sürüm çıkınca uygulamanın üstünde "Güncelleme var, güncelle" düğmesi belirir. Kaldırmak için Windows Ayarlar > Uygulamalar.
 
